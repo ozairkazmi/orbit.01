@@ -1,0 +1,6 @@
+{
+  "name": "Orbit",
+  "description": "A next-generation social platform where people connect, explore interactive Worlds with perspective branches, join Circles, and collaborate on Open Loops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
